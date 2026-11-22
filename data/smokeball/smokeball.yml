@@ -1,0 +1,11 @@
+name: "Smokeball"
+description: "Practice management software focused on document automation and productivity for small law firms. Cloud-based with desktop integration. Paid subscription."
+source_url: "https://www.smokeball.com/"
+category: "Practice Management"
+tags:
+  - "paid"
+  - "cloud"
+  - "document-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/www.smokeball.com.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://www.smokeball.com/>\n"
+updated_at: "2026-11-22 04:58"

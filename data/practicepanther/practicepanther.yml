@@ -1,0 +1,11 @@
+name: "PracticePanther"
+description: "Legal practice management software for solo and small firms. Features automation, billing, and client portal. Paid subscription."
+source_url: "https://www.practicepanther.com/"
+category: "Practice Management"
+tags:
+  - "paid"
+  - "cloud"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/www.practicepanther.com.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://www.practicepanther.com/>\n"
+updated_at: "2026-11-22 04:58"

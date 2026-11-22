@@ -1,0 +1,16 @@
+- id: paid
+  name: "Paid"
+- id: cloud
+  name: "Cloud"
+- id: api
+  name: "API"
+- id: ai-powered
+  name: "AI-Powered"
+- id: enterprise
+  name: "Enterprise"
+- id: document-automation
+  name: "Document Automation"
+- id: self-hosted
+  name: "Self-Hosted"
+- id: freemium
+  name: "Freemium"

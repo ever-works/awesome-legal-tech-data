@@ -1,0 +1,12 @@
+- id: practice-management
+  name: "Practice Management"
+- id: legal-ai-research-and-drafting
+  name: "Legal AI (Research & Drafting)"
+- id: contract-lifecycle-management
+  name: "Contract Lifecycle Management"
+- id: e-discovery
+  name: "E-Discovery"
+- id: legal-billing
+  name: "Legal Billing"
+- id: document-automation
+  name: "Document Automation"

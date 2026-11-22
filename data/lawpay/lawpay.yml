@@ -1,0 +1,11 @@
+name: "LawPay"
+description: "Payment processing solution designed for law firms. Handles trust accounting and credit card payments. Paid transaction/subscription model."
+source_url: "https://www.lawpay.com/"
+category: "Legal Billing"
+tags:
+  - "paid"
+  - "cloud"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/www.lawpay.com.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://www.lawpay.com/>\n"
+updated_at: "2026-11-22 04:58"

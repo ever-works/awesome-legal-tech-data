@@ -1,0 +1,13 @@
+name: "Relativity"
+description: "E-discovery platform for managing large volumes of data in litigation and investigations. Available as cloud and self-hosted. Paid subscription."
+source_url: "https://www.relativity.com/"
+category: "E-Discovery"
+tags:
+  - "paid"
+  - "enterprise"
+  - "cloud"
+  - "self-hosted"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/www.relativity.com.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://www.relativity.com/>\n"
+updated_at: "2026-11-22 04:58"

@@ -1,0 +1,12 @@
+name: "Luminance"
+description: "AI platform for contract review and negotiation. Uses proprietary legal language model. Paid subscription."
+source_url: "https://www.luminance.com/"
+category: "Contract Lifecycle Management"
+tags:
+  - "paid"
+  - "enterprise"
+  - "ai-powered"
+  - "cloud"
+icon_url: "https://icons.duckduckgo.com/ip3/www.luminance.com.ico"
+markdown: "## Pricing\n\nPaid.\n\n## Links\n\n- Website: <https://www.luminance.com/>\n"
+updated_at: "2026-11-22 04:58"

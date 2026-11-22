@@ -1,0 +1,12 @@
+name: "PandaDoc"
+description: "Document automation software for creating, approving, and e-signing proposals and contracts. Offers free plan. Freemium model."
+source_url: "https://www.pandadoc.com/"
+category: "Document Automation"
+tags:
+  - "freemium"
+  - "paid"
+  - "cloud"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/www.pandadoc.com.ico"
+markdown: "## Pricing\n\nFreemium.\n\n## Links\n\n- Website: <https://www.pandadoc.com/>\n"
+updated_at: "2026-11-22 04:58"
