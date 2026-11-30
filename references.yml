@@ -1,14 +1,88 @@
-- url: "https://techindex.law.stanford.edu/"
-  title: "techindex.law.stanford.edu — Legal Tech Company Database | CodeX TechIndex"
-- url: "https://www.softwaresuggest.com/legal-case-management-software"
-  title: "SoftwareSuggest — Legal Case Management software"
-- url: "https://www.softwaresuggest.com/enterprise-legal-management-software"
-  title: "SoftwareSuggest — Enterprise Legal Management Software"
-- url: "https://openalternative.co/categories/business-software/legal"
-  title: "OpenAlternative — Legal"
-- url: "https://en.wikipedia.org/wiki/Category:Legal_software"
-  title: "Wikipedia — Category:Legal software"
-- url: "https://raw.githubusercontent.com/tanko-r/awesome-legal-tech/HEAD/README.md"
-  title: "GitHub list — tanko-r/awesome-legal-tech (32★)"
-- url: "https://github.com/topics/legaltech"
-  title: "GitHub topic — `legaltech` (2,140 repos)"
+- url: https://en.wikipedia.org/wiki/Category:Legal_software
+  title: Wikipedia — Category:Legal software
+  normalized_url: https://en.wikipedia.org/wiki/Category:Legal_software
+- url: https://github.com/topics/legaltech
+  title: GitHub topic — `legaltech` (2,140 repos)
+  normalized_url: https://github.com/topics/legaltech
+- url: https://ironcladapp.com/
+  normalized_url: https://ironcladapp.com/
+  first_seen_at: 2026-11-30T03:12:41.105Z
+  last_attempted_at: 2026-11-30T03:12:41.105Z
+  status: empty
+  items_created: 0
+  pipeline: agent-pipeline
+  provider: Local (Readability)
+  error: "No items retrieved from URL: https://ironcladapp.com/"
+- url: https://openalternative.co/categories/business-software/legal
+  title: OpenAlternative — Legal
+  normalized_url: https://openalternative.co/categories/business-software/legal
+- url: https://raw.githubusercontent.com/tanko-r/awesome-legal-tech/HEAD/README.md
+  normalized_url: https://raw.githubusercontent.com/tanko-r/awesome-legal-tech/HEAD/README.md
+  first_seen_at: 2026-11-30T03:01:24.385Z
+  last_attempted_at: 2026-11-30T03:01:24.385Z
+  status: empty
+  items_created: 0
+  pipeline: agent-pipeline
+  provider: Tavily
+  error: "No items retrieved from URL:
+    https://raw.githubusercontent.com/tanko-r/awesome-legal-tech/HEAD/README.md"
+- url: https://techindex.law.stanford.edu/
+  normalized_url: https://techindex.law.stanford.edu/
+  first_seen_at: 2026-11-30T03:01:10.253Z
+  last_attempted_at: 2026-11-30T03:01:10.253Z
+  status: empty
+  items_created: 0
+  pipeline: agent-pipeline
+  provider: Local (Readability)
+  error: "No items retrieved from URL: https://techindex.law.stanford.edu/"
+- url: https://www.clio.com/
+  normalized_url: https://www.clio.com/
+  first_seen_at: 2026-11-30T03:01:49.231Z
+  last_attempted_at: 2026-11-30T03:01:49.231Z
+  status: empty
+  items_created: 0
+  pipeline: agent-pipeline
+  provider: Tavily
+  error: "No items retrieved from URL: https://www.clio.com/"
+- url: https://www.harvey.ai/
+  normalized_url: https://www.harvey.ai/
+  first_seen_at: 2026-11-30T03:09:30.783Z
+  last_attempted_at: 2026-11-30T03:09:30.783Z
+  status: empty
+  items_created: 0
+  pipeline: agent-pipeline
+  provider: Local (Readability)
+  error: "No items retrieved from URL: https://www.harvey.ai/"
+- url: https://www.mycase.com/
+  normalized_url: https://www.mycase.com/
+  first_seen_at: 2026-11-30T03:02:20.921Z
+  last_attempted_at: 2026-11-30T03:02:20.921Z
+  status: empty
+  items_created: 0
+  pipeline: agent-pipeline
+  provider: Local (Readability)
+  error: "No items retrieved from URL: https://www.mycase.com/"
+- url: https://www.practicepanther.com/
+  normalized_url: https://www.practicepanther.com/
+  first_seen_at: 2026-11-30T03:02:51.011Z
+  last_attempted_at: 2026-11-30T03:02:51.011Z
+  status: empty
+  items_created: 0
+  pipeline: agent-pipeline
+  provider: Local (Readability)
+  error: "No items retrieved from URL: https://www.practicepanther.com/"
+- url: https://www.smokeball.com/
+  normalized_url: https://www.smokeball.com/
+  first_seen_at: 2026-11-30T03:06:15.893Z
+  last_attempted_at: 2026-11-30T03:06:15.893Z
+  status: empty
+  items_created: 0
+  pipeline: agent-pipeline
+  provider: Local (Readability)
+  error: "No items retrieved from URL: https://www.smokeball.com/"
+- url: https://www.softwaresuggest.com/enterprise-legal-management-software
+  title: SoftwareSuggest — Enterprise Legal Management Software
+  normalized_url: https://www.softwaresuggest.com/enterprise-legal-management-software
+- url: https://www.softwaresuggest.com/legal-case-management-software
+  title: SoftwareSuggest — Legal Case Management software
+  normalized_url: https://www.softwaresuggest.com/legal-case-management-software
