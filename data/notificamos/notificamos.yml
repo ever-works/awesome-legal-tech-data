@@ -1,0 +1,11 @@
+name: "Notificamos"
+description: "Notificamos is a Brazilian platform for sending extrajudicial notices by email, SMS and WhatsApp with a digital proof of delivery. Each notice keeps an evidence trail with integrity hashes, delivery events, a time stamp when applicable and a technical report, plus a public page to check its authenticity. Paid, with per-notice credits or monthly plans."
+source_url: "https://notificamos.com.br/"
+category: "Document Automation"
+tags:
+  - "paid"
+  - "cloud"
+  - "api"
+icon_url: "https://icons.duckduckgo.com/ip3/notificamos.com.br.ico"
+markdown: "## Pricing\n\nPaid. Credits per notice or monthly plans, priced in BRL.\n\n## Links\n\n- Website: <https://notificamos.com.br/>\n- Pricing: <https://notificamos.com.br/planos>\n"
+updated_at: "2026-12-07 17:40"
