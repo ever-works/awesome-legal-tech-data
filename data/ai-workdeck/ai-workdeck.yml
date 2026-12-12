@@ -1,0 +1,12 @@
+name: "AI WorkDeck"
+description: "AI WorkDeck is an open-source desktop workspace for lawyers on macOS and Windows. It organizes files by matter, links AI answers to their sources, keeps a Git-backed version history, and writes AI edits as Word tracked changes to accept or reject. Free community edition (AGPL-3.0), with paid credits and a Pro plan."
+source_url: "https://workdeck.ai/en"
+category: "Legal AI (Research & Drafting)"
+tags:
+  - "freemium"
+  - "ai-powered"
+  - "self-hosted"
+  - "document-automation"
+icon_url: "https://icons.duckduckgo.com/ip3/workdeck.ai.ico"
+markdown: "## Pricing\n\nFreemium. The desktop Community Edition is free and open source (AGPL-3.0). Online AI services use paid credits, and Personal Pro is $19.99 per 30 days, with a lower introductory price.\n\n## Links\n\n- Website: <https://workdeck.ai/en>\n- Pricing: <https://workdeck.ai/en/pricing>\n- Source code: <https://github.com/AI-WorkDeck/aiworkdeck>\n"
+updated_at: "2026-12-12 09:08"
