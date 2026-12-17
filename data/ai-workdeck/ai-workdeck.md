@@ -1,6 +1,6 @@
 ## Pricing
 
-Freemium. The desktop Community Edition is free and open source (AGPL-3.0). Online AI services use paid credits, and Personal Pro is $19.99 per 30 days, with a lower introductory price.
+Freemium. The desktop Community Edition is free and open source (AGPL-3.0). Paid plans and online AI credits are listed at https://workdeck.ai/en/pricing.
 
 ## Links
 
